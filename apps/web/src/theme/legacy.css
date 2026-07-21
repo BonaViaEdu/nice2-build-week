@@ -1,0 +1,102 @@
+.theme-legacy {
+  min-height: 100vh;
+  color: #161616;
+  background: #f3f1ea;
+  font-family: Inter, var(--font-ui);
+}
+.legacy-shell { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 100vh; }
+.legacy-shell > aside { background: #171713; color: #f7f3e8; padding: 28px 18px; position: sticky; top: 0; height: 100vh; }
+.legacy-shell .brand { font-weight: 900; letter-spacing: .14em; font-size: 22px; line-height: .9; margin: 0 10px 42px; }
+.legacy-shell .brand span { font-size: 11px; letter-spacing: .48em; color: #b8b4a7; }
+.legacy-shell .nav { display: block; width: 100%; border: 0; background: transparent; color: #aaa79d; padding: 12px 14px; text-align: left; border-radius: 9px; cursor: pointer; margin-bottom: 4px; }
+.legacy-shell .nav:hover, .legacy-shell .nav.active { color: white; background: #2b2a25; }
+.legacy-shell .mode { position: absolute; bottom: 24px; left: 28px; right: 20px; font-size: 9px; letter-spacing: .16em; color: #747269; }
+.legacy-shell > main { padding: 44px 48px 80px; max-width: 1500px; width: 100%; }
+.legacy-shell > main > header { display: flex; align-items: start; justify-content: space-between; gap: 24px; border-bottom: 1px solid #d1cec4; padding-bottom: 28px; }
+.legacy-shell h1 { font-size: clamp(38px, 5vw, 72px); line-height: .92; margin: 10px 0 14px; letter-spacing: -.04em; }
+.legacy-shell h2 { font-size: 32px; margin: 4px 0; }
+.legacy-shell header p, .legacy-shell .set-head p { color: #66635c; }
+.legacy-shell .eyebrow { font-size: 10px; letter-spacing: .24em; font-weight: 800; color: #77736a; }
+.legacy-shell .refresh { border: 1px solid #26251f; background: transparent; padding: 10px 18px; border-radius: 999px; cursor: pointer; }
+.legacy-shell .header-actions { display: flex; gap: 10px; align-items: end; }
+.legacy-shell .header-actions label { display: grid; gap: 5px; font-size: 10px; color: #6c685f; }
+.legacy-shell .header-actions input { width: 220px; padding: 10px 12px; border: 1px solid #aaa69b; background: #fffef9; }
+.legacy-shell .metrics { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; background: #cbc8be; border: 1px solid #cbc8be; margin: 28px 0 48px; }
+.legacy-shell .metrics article { background: #f3f1ea; padding: 18px; min-height: 110px; display: flex; flex-direction: column; justify-content: space-between; }
+.legacy-shell .metrics span { color: #747168; font-size: 12px; }
+.legacy-shell .metrics strong { font-size: 36px; }
+.legacy-shell .section-title { display: flex; justify-content: space-between; margin-bottom: 20px; }
+.legacy-shell .error, .legacy-shell .warning, .legacy-shell .success { margin: 20px 0; padding: 14px; }
+.legacy-shell .error { background: #fff0ee; border: 1px solid #c36559; }
+.legacy-shell .warning { background: #fff5d8; border: 1px solid #b99433; }
+.legacy-shell .success { background: #edf8ee; border: 1px solid #66866a; }
+.legacy-shell .empty { border: 1px dashed #9f9b91; padding: 40px; background: rgba(255,255,255,.35); }
+.legacy-shell .change-set { margin-top: 34px; }
+.legacy-shell .change-set.test-only { border: 3px solid #a14f42; padding: 14px; background: rgba(161,79,66,.04); }
+.legacy-shell .set-head { display: flex; justify-content: space-between; align-items: start; margin-bottom: 14px; }
+.legacy-shell .set-head h3 { font-size: 24px; margin: 8px 0 0; }
+.legacy-shell time { color: #77736a; font-size: 12px; }
+.legacy-shell .pill { display: inline-block; border: 1px solid #aaa69b; border-radius: 999px; padding: 4px 8px; font-size: 10px; text-transform: uppercase; }
+.legacy-shell .change-card { background: #fffef9; border: 1px solid #d1cec4; padding: 24px; margin-bottom: 14px; }
+.legacy-shell .change-top { display: flex; justify-content: space-between; gap: 20px; }
+.legacy-shell .change-top h4 { margin: 6px 0 18px; font-size: 22px; }
+.legacy-shell .change-type { font-size: 10px; text-transform: uppercase; letter-spacing: .16em; color: #716e65; }
+.legacy-shell .tags { display: flex; gap: 6px; flex-wrap: wrap; justify-content: end; }
+.legacy-shell .tags span { background: #ece9df; padding: 5px 8px; font-size: 10px; border-radius: 3px; }
+.legacy-shell .diff { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.legacy-shell .diff > div { border-top: 3px solid #22211d; background: #f4f1e8; padding: 14px; min-width: 0; }
+.legacy-shell .diff h5, .legacy-shell .evidence h5 { margin: 0 0 8px; text-transform: uppercase; letter-spacing: .12em; font-size: 10px; }
+.legacy-shell pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font: 12px/1.55 var(--font-mono); }
+.legacy-shell .evidence { margin-top: 18px; border: 1px solid #b8b3a6; padding: 14px; }
+.legacy-shell blockquote { margin: 8px 0; font-size: 14px; line-height: 1.5; }
+.legacy-shell blockquote small { color: #5f5b54; margin-left: 8px; }
+.legacy-shell .impact { margin-top: 16px; font-size: 12px; color: #68655d; }
+.legacy-shell .actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; border-top: 1px solid #dfdcd3; margin-top: 18px; padding-top: 16px; }
+.legacy-shell .actions span { margin-right: auto; font-size: 12px; }
+.legacy-shell .actions button { border: 1px solid #33312a; background: #fffef9; padding: 8px 12px; cursor: pointer; }
+.legacy-shell .actions button:first-of-type { background: #23221d; color: white; }
+.legacy-shell .actions button.danger { border-color: #8d5149; color: #8d5149; }
+.legacy-shell .actions button:disabled { opacity: .5; cursor: wait; }
+.legacy-shell .edit-panel { margin-top:18px; padding:16px; background:#f1eee4; border:1px solid #c7c3b8; display:grid; gap:12px; }
+.legacy-shell .edit-panel label { display:grid; gap:6px; font-size:12px; font-weight:700; }
+.legacy-shell .edit-panel textarea { min-height:140px; resize:vertical; padding:12px; border:1px solid #aaa69b; background:#fffef9; font:12px/1.5 var(--font-mono); }
+.legacy-shell .edit-panel input { padding:10px 12px; border:1px solid #aaa69b; background:#fffef9; }
+.legacy-shell .edit-panel div { display:flex; justify-content:flex-end; gap:8px; }
+.legacy-shell .edit-panel button { border:1px solid #33312a; background:#fffef9; padding:8px 12px; }
+.legacy-shell .edit-panel button:first-child { background:#23221d; color:white; }
+.legacy-shell .record-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.legacy-shell .record-card, .legacy-shell .source-card, .legacy-shell .governance article { background:#fffef9; border:1px solid #d1cec4; padding:22px; }
+.legacy-shell .record-card h3, .legacy-shell .source-card h3 { margin:6px 0 16px; }
+.legacy-shell .record-card pre { margin:20px 0; padding:14px; background:#f4f1e8; }
+.legacy-shell .record-card.inactive { opacity:.58; }
+.legacy-shell .source-list { display:grid; gap:14px; }
+.legacy-shell .source-card code { display:block; overflow-wrap:anywhere; color:#5d5952; font-size:11px; }
+.legacy-shell .source-card details { margin-top:18px; }
+.legacy-shell .source-card summary { cursor:pointer; font-weight:700; }
+.legacy-shell .governance { display:grid; grid-template-columns:1.4fr 1fr; gap:16px; }
+.legacy-shell .governance li { margin:9px 0; }
+.legacy-shell .audit-list { margin-top:18px; border-top:1px solid #cbc8be; }
+.legacy-shell .audit-list article { display:grid; grid-template-columns:180px 1fr 120px 150px; gap:12px; padding:12px 0; border-bottom:1px solid #d9d6cd; font-size:12px; }
+
+@media (max-width: 1050px) {
+  .legacy-shell .metrics { grid-template-columns: repeat(3, 1fr); }
+  .legacy-shell .diff { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .legacy-shell { grid-template-columns: 1fr; }
+  .legacy-shell > aside { position: static; height: auto; padding: 8px; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 4px; }
+  .legacy-shell .brand, .legacy-shell .mode { display: none; }
+  .legacy-shell .nav { margin: 0; padding: 10px 4px; text-align: center; font-size: 12px; }
+  .legacy-shell > main { padding: 26px 18px 60px; }
+  .legacy-shell > main > header { flex-direction: column; }
+  .legacy-shell header h1 { font-size: 52px; }
+  .legacy-shell .metrics { grid-template-columns: repeat(2, 1fr); }
+  .legacy-shell .change-top, .legacy-shell .set-head { flex-direction: column; }
+  .legacy-shell .header-actions { flex-direction:column; align-items:stretch; width:100%; }
+  .legacy-shell .header-actions input { width:100%; }
+  .legacy-shell .record-grid, .legacy-shell .governance { grid-template-columns:1fr; }
+  .legacy-shell .audit-list article { grid-template-columns:1fr; }
+  .legacy-shell .tags { justify-content: start; }
+  .legacy-shell .actions { align-items:stretch; flex-wrap:wrap; }
+  .legacy-shell .actions span { width:100%; }
+}

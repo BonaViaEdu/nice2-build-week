@@ -1,0 +1,12 @@
+{
+  "workflow_type": "UNIFIED_IDENTITY_SCENARIO",
+  "identity_root_ref": "PUBLIC_FOUNDER_ALINA",
+  "snapshot_ref": "PUBLIC-DEMO-v1.0",
+  "life_thread_refs": ["founder","marketing-leader","novel-writer","travel-creator","singer-musician","nonprofit-operator","product-builder","family-daughter"],
+  "qualitative_activation_only": true,
+  "allowed_activation_levels": ["DOMINANT","STRONG","PRESENT","BACKGROUND"],
+  "required_conditions": ["scenario","time_horizon","available_resources","current_state","explicit_assumptions","policy_context"],
+  "required_output_labels": ["SAME_IDENTITY_DIFFERENT_SCENARIO","ASSUMPTION_DEPENDENT","NOT_A_GUARANTEED_PREDICTION","NO_AUTOMATIC_IDENTITY_WRITEBACK"],
+  "independent_life_thread_final_judgments": false,
+  "canonical_writeback": false
+}

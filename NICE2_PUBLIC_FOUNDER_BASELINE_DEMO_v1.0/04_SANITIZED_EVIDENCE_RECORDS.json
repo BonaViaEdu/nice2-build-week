@@ -1,0 +1,8 @@
+{
+  "source": "APPROVED_PUBLIC_FOUNDER_STORY",
+  "records": [
+    {"evidence_id":"PUBLIC-EVIDENCE-001","quote":"I did not have a productivity problem. I had eight meaningful lives and one body.","occurrence_index":0,"start_codepoint":0,"end_codepoint":81,"context":"Approved public founder story: short version.","truth_layer":"FOUNDER_SELF_REPORT"},
+    {"evidence_id":"PUBLIC-EVIDENCE-002","quote":"During OpenAI Build Week, I was vibe-coding BonaVia Compass while also writing, creating and managing several real projects.","occurrence_index":0,"start_codepoint":0,"end_codepoint":124,"context":"Approved public founder story: full version.","truth_layer":"OBSERVED_PUBLIC_BEHAVIOR"},
+    {"evidence_id":"PUBLIC-EVIDENCE-003","quote":"What if one governed model of me could understand the many threads of my life, make one coherent judgment, and then delegate the work that does not require my physical presence?","occurrence_index":0,"start_codepoint":0,"end_codepoint":177,"context":"Approved public founder story: full version.","truth_layer":"FOUNDER_SELF_INTERPRETATION"}
+  ]
+}

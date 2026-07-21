@@ -1,0 +1,7 @@
+{
+  "matrix": [
+    {"hypothesis_id":"PUBLIC-HYPOTHESIS-A","supporting_evidence_ids":["PUBLIC-EVIDENCE-001","PUBLIC-EVIDENCE-002"],"alternative_explanation":"Ordinary overcommitment rather than an identity mechanism.","counterevidence":"She can stop or defer paths that no longer feel meaningful.","confidence":"MEDIUM","falsification_condition":"Dropping an important project repeatedly feels neutral when the identity need is met elsewhere."},
+    {"hypothesis_id":"PUBLIC-HYPOTHESIS-B","supporting_evidence_ids":["PUBLIC-EVIDENCE-002","PUBLIC-EVIDENCE-003"],"alternative_explanation":"System-building may be only the most practical Build Week tool.","counterevidence":"Direct simplification or exiting a project may sometimes be preferred.","confidence":"MEDIUM_HIGH","falsification_condition":"Constraints are repeatedly accepted without building, delegating or reorganizing."},
+    {"hypothesis_id":"PUBLIC-HYPOTHESIS-C","supporting_evidence_ids":["PUBLIC-EVIDENCE-001","PUBLIC-EVIDENCE-002"],"alternative_explanation":"The portfolio may be coherent and mutually reinforcing.","counterevidence":"Nice2 may make the portfolio sustainable.","confidence":"MEDIUM","falsification_condition":"Multiple tracks consistently improve focus, energy and completion without increasing unfinished work."}
+  ]
+}

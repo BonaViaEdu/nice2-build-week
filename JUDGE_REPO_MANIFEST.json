@@ -1,0 +1,690 @@
+{
+  "data_boundary": "APPROVED_PUBLIC_AND_SYNTHETIC_ONLY",
+  "deployed_source_commit": "4973114f7c579502f99fd833a8d4a5ee0e73239a",
+  "deployment_performed": true,
+  "files": [
+    {
+      "bytes": 1066,
+      "path": "LICENSE",
+      "sha256": "832547f4303271f81112043c9c05d45e4c18a726952e99e8e8a9b340e5ace90b"
+    },
+    {
+      "bytes": 933,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/00_MANIFEST.md",
+      "sha256": "48f8cb95dd050fafebd6e8db0544023b579b6c3eca30f39c1dd7a98998eead7d"
+    },
+    {
+      "bytes": 1906,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/01_PUBLIC_FOUNDER_STORY.md",
+      "sha256": "81360b1b6cbbd3a6a00b143bfe0fac4c2a4dc39fce14ca43a043c29c38305edd"
+    },
+    {
+      "bytes": 299,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/02_IDENTITY_ROOT.json",
+      "sha256": "e1f5308570897dacf096afc11a2890482181b6a07192ea141fbd3cf46d81ad12"
+    },
+    {
+      "bytes": 4074,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/03_LIFE_THREAD_MAP.json",
+      "sha256": "1e4196e102ae7b9179a89ca27c45b04ec78ff087466a0af904f9f5211a142a53"
+    },
+    {
+      "bytes": 1086,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/04_SANITIZED_EVIDENCE_RECORDS.json",
+      "sha256": "9c55abdd6bbf2e63faa61013062969bb27b6c071134e476c0b594eb07274be8a"
+    },
+    {
+      "bytes": 1032,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/05_NARRATIVE_IDENTITY_ANALYSIS.md",
+      "sha256": "eaba34a9ea456c8f2ff0387fda61314904c3e14ebaffca22b07fd7ecce9feced"
+    },
+    {
+      "bytes": 1754,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/06_DEEP_INTERPRETIVE_HYPOTHESES.md",
+      "sha256": "098e09c82d8b6f946284a7898e82c8909f5897781030a9535c7ddb857782b453"
+    },
+    {
+      "bytes": 1303,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/07_EVIDENCE_COUNTEREVIDENCE_MATRIX.json",
+      "sha256": "23fa66f7a71194abd33597a24caa4a136c29069b06f6c2b4ca4de120cef5b3ab"
+    },
+    {
+      "bytes": 782,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/08_SIMULATION_PARAMETER_MAP.json",
+      "sha256": "8b43628fa053cec8a2b1641a453d098e8a264a6fcffa983fcf0774cd22702418"
+    },
+    {
+      "bytes": 750,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/09_DISCLOSURE_AND_APPROVAL_RECEIPT.md",
+      "sha256": "76aada7cc608f9d03dbf2a7defa8ac55c288fd668b06320ccc8e462c0a7c3e22"
+    },
+    {
+      "bytes": 1362,
+      "path": "NICE2_PUBLIC_FOUNDER_BASELINE_DEMO_v1.0/99_COMBINED_PUBLIC_BASELINE.md",
+      "sha256": "7fdcb2696b725b3c16368ef650718ca09e9bd391ba9aa4fdfd712e5bfd537add"
+    },
+    {
+      "bytes": 7962,
+      "path": "README.md",
+      "sha256": "d72cf92c89786e88cb4a2e99fc2ff7103c834feb287c00ccd541e4e8d422442f"
+    },
+    {
+      "bytes": 1923,
+      "path": "apps/web/index.html",
+      "sha256": "ab9064240216e75abc11b71b0acfc99ad377511a62ff9618bf1edb688b59cbf1"
+    },
+    {
+      "bytes": 58980,
+      "path": "apps/web/package-lock.json",
+      "sha256": "c9e56625831499419f96ceb45a75651252e7f6dbed8a9e25ec1430766b7895e6"
+    },
+    {
+      "bytes": 612,
+      "path": "apps/web/package.json",
+      "sha256": "e789e6938184d296264d5599444b5699c222081c82fd3831047a55712b17ee0b"
+    },
+    {
+      "bytes": 271,
+      "path": "apps/web/public/nice2-favicon.svg",
+      "sha256": "fb985a94803209255ef97743b1b0c566efdabf4f312999066e3f846d4dc7d065"
+    },
+    {
+      "bytes": 55264,
+      "path": "apps/web/public/nice2-og.png",
+      "sha256": "d2c3c9248ab7bced678308ad6ac92c3b2054a0056c3728f8a2197a37d6293837"
+    },
+    {
+      "bytes": 1539,
+      "path": "apps/web/public/nice2-og.svg",
+      "sha256": "11295162f9e758c3bdb9939989b3afbaf4830ef1f8bd6ea51c0655b18d61e4ea"
+    },
+    {
+      "bytes": 8775,
+      "path": "apps/web/src/App.tsx",
+      "sha256": "f3e35255cb7901aa4144855e9d3d2a755a4e815d8162c4f0c179717c5569a785"
+    },
+    {
+      "bytes": 13505,
+      "path": "apps/web/src/Nice2Operator.tsx",
+      "sha256": "5b87807eeeaf8f7b9510eb30fef1c0cff87c6d3467006aeed5ead6d2af2bd3b8"
+    },
+    {
+      "bytes": 110706,
+      "path": "apps/web/src/assets/rooms/archive-room-v2.webp",
+      "sha256": "4a6c5e89b6356bbed96279d634e4c37e2da2fc6f9c539e5ed9f25b73029fb2f8"
+    },
+    {
+      "bytes": 116740,
+      "path": "apps/web/src/assets/rooms/bedroom-v2.webp",
+      "sha256": "2847c6b1fab56e77cecba5041755b599bae9ae80be579999ad1533b15ac38197"
+    },
+    {
+      "bytes": 96544,
+      "path": "apps/web/src/assets/rooms/bedroom.webp",
+      "sha256": "2ae19b64a5ba09ce45a7d70973c8e4b4822f1069f68acc5b4aeb530be6bb7b54"
+    },
+    {
+      "bytes": 124438,
+      "path": "apps/web/src/assets/rooms/kitchen-v2.webp",
+      "sha256": "fd8243bf3b04b64563383c1799dac9442208d56818f5eb1297712f4b1c61cf79"
+    },
+    {
+      "bytes": 127436,
+      "path": "apps/web/src/assets/rooms/living-room-v2.webp",
+      "sha256": "99877b11588482abf325f15f1669dfcc014b82fe4b69c52708b51aa5003640de"
+    },
+    {
+      "bytes": 70834,
+      "path": "apps/web/src/assets/rooms/living-room.webp",
+      "sha256": "fe554b3d0ae69238d0633c3ae46791ae8acac3720133a04aadfbaf2821952680"
+    },
+    {
+      "bytes": 56004,
+      "path": "apps/web/src/assets/rooms/materials-room.webp",
+      "sha256": "fe1ae11a2ec4a3e60ba0fc8768a8444b888d635ca30252a9e500174c4944e214"
+    },
+    {
+      "bytes": 126012,
+      "path": "apps/web/src/assets/rooms/study-v2.webp",
+      "sha256": "11120894d1b7c4c6ee92e3b5d193507c7d96f1cc5d16842efac7709d1cd686d3"
+    },
+    {
+      "bytes": 78924,
+      "path": "apps/web/src/assets/rooms/study.webp",
+      "sha256": "7e29adc03c54c38f24364a4fafb5df79cdc7cfd9151efd688ffd3ef839ee85d3"
+    },
+    {
+      "bytes": 8832,
+      "path": "apps/web/src/assets/rooms/vault.webp",
+      "sha256": "d390a43cc856016a878dab622a2fa7418b7e972b59db35d3fc235203388e47c0"
+    },
+    {
+      "bytes": 462,
+      "path": "apps/web/src/assets.ts",
+      "sha256": "6fbcf43cd767c6737fd1b7b4eaed76afbeecdb6f7386d6b088273abdb9884ad4"
+    },
+    {
+      "bytes": 7245,
+      "path": "apps/web/src/components/ResidenceShell.tsx",
+      "sha256": "553f4b21526ce2aabb2c0ad7f5f28c3533d7257f18da290990c599ddfb1784ef"
+    },
+    {
+      "bytes": 37431,
+      "path": "apps/web/src/components/ResidenceViews.tsx",
+      "sha256": "bad493e7a6fd1c17ed09206909ea9099c52505b07ccbef783cd18ea3924be02b"
+    },
+    {
+      "bytes": 5997,
+      "path": "apps/web/src/content/residenceCopy.ts",
+      "sha256": "363110211276f5c614d8163f2bbcbcc785e2208e5f61a70c2023cfa039a9f6d9"
+    },
+    {
+      "bytes": 12578,
+      "path": "apps/web/src/content/residencePresentation.ts",
+      "sha256": "33978c50333376872b2ea7deadaf2c0c07a22433046106f2e835672762945b0f"
+    },
+    {
+      "bytes": 15960,
+      "path": "apps/web/src/demo/nice2PublicDemo.ts",
+      "sha256": "435da17e1e67384b142a9b869397068e3f1aa503c8a1f541412775b05da673bf"
+    },
+    {
+      "bytes": 239,
+      "path": "apps/web/src/main.tsx",
+      "sha256": "294f62f7961cca8822a5474309fbc9f35bf45b61fc815fc7d8ecc17b64afe583"
+    },
+    {
+      "bytes": 5104,
+      "path": "apps/web/src/nice2/ConsoleDemo.tsx",
+      "sha256": "a7e3fb1958c3a81aa5757bec13f8fc34a863e4e001a19432a64f9d23b849e17f"
+    },
+    {
+      "bytes": 3461,
+      "path": "apps/web/src/nice2/Nice2App.tsx",
+      "sha256": "0649ac5a1883146a7157b4f50562e6fcb235931454a514a87c18b80faf98b74d"
+    },
+    {
+      "bytes": 3845,
+      "path": "apps/web/src/nice2/Nice2Frame.tsx",
+      "sha256": "72b9954e6cd3a7fa2c66028639fe1edb4c575690315eaa7737d07ed878d6efed"
+    },
+    {
+      "bytes": 15400,
+      "path": "apps/web/src/nice2/Nice2Pages.tsx",
+      "sha256": "0754e7ad13d1ebd94905231095f5c9dbe955cb28976c0beb6b5936a19862cc26"
+    },
+    {
+      "bytes": 2933,
+      "path": "apps/web/src/nice2/PublicClientApp.tsx",
+      "sha256": "88930ea53de393e84ba9525584d1e7a74d0d564baa1438ff7abc076941573416"
+    },
+    {
+      "bytes": 1611,
+      "path": "apps/web/src/nice2/nice2DemoState.ts",
+      "sha256": "5a3f539c6d1d5d402fb473b91f3a7f5c7002d5e441264ff8cba6b1c8f887111f"
+    },
+    {
+      "bytes": 82041,
+      "path": "apps/web/src/nice2/nice2PublicClientState.ts",
+      "sha256": "0733e677ecd1e9cf0fb0d10c9f1764d8fe8763009c55e23cb4c6e1f71678161e"
+    },
+    {
+      "bytes": 3123,
+      "path": "apps/web/src/nice2/nice2PublicDemoStore.tsx",
+      "sha256": "461f3e0efdd858b6f6ee6cc9756623b4ddadcdb7e890d23aafdfc0d992669a64"
+    },
+    {
+      "bytes": 7427,
+      "path": "apps/web/src/nice2/publicClient/EvidenceBrowserPage.tsx",
+      "sha256": "8f45c09fec42d971319f72dd84ce14f7d835afdcfa1ca6aca3641986d77d2d82"
+    },
+    {
+      "bytes": 2456,
+      "path": "apps/web/src/nice2/publicClient/EvidenceDetailPanel.tsx",
+      "sha256": "a200d66d455bc095fd5fe317722a862dd5dc757580fd5bcc4e83ff4e2e6304ba"
+    },
+    {
+      "bytes": 16426,
+      "path": "apps/web/src/nice2/publicClient/GovernanceConsolePage.tsx",
+      "sha256": "d47e287a237032d9d831e963955c10e1be5bfa7d59526c255856eb2850a56772"
+    },
+    {
+      "bytes": 5171,
+      "path": "apps/web/src/nice2/publicClient/LifeThreadsPage.tsx",
+      "sha256": "bda46958eace2eecbf7ca508d32955572c8b19a24321de780ec0a333d657faf9"
+    },
+    {
+      "bytes": 8489,
+      "path": "apps/web/src/nice2/publicClient/LivingRoomPage.tsx",
+      "sha256": "bd6b36bb61448a52b3c830179a5d44ed1751ba0a2f4c03b6a0a2a8b4178630a0"
+    },
+    {
+      "bytes": 8929,
+      "path": "apps/web/src/nice2/publicClient/PublicClientFrame.tsx",
+      "sha256": "66e671108afdea8de402becc117a324bbcf22e4bfdb37915a9b79fbbd82f3836"
+    },
+    {
+      "bytes": 12064,
+      "path": "apps/web/src/nice2/publicClient/RealityLoopPage.tsx",
+      "sha256": "bf16c4a3d7d938919977daa1f5cc87a4abc25acd3a55f0ff6cf470dac2ba062c"
+    },
+    {
+      "bytes": 9667,
+      "path": "apps/web/src/nice2/publicClient/ScenarioBuilderPage.tsx",
+      "sha256": "63fcc4569779c6d5e6b80c26e0b992f15976a4a1716da8647c721c5e76cef9c4"
+    },
+    {
+      "bytes": 5636,
+      "path": "apps/web/src/nice2/publicClient/SelfPage.tsx",
+      "sha256": "3a8ddcd5d4207d8f0613d04a7562ebba2a4a8f6c6fd2c25ab25d0b44b675b946"
+    },
+    {
+      "bytes": 10569,
+      "path": "apps/web/src/nice2/publicClient/StudioWorkbenchPage.tsx",
+      "sha256": "557ca38ed0d565f4f3a43e751577ee6d9360eb5bda3d97490575459663b23bbf"
+    },
+    {
+      "bytes": 92336,
+      "path": "apps/web/src/nice2/publicClient/publicClient.css",
+      "sha256": "bb83416bb8698734fc1b09f44195ed2019771b6701fe326bee691a5a51f0cec2"
+    },
+    {
+      "bytes": 272,
+      "path": "apps/web/src/nice2/publicClient/publicNavigation.ts",
+      "sha256": "b3891903dca634c779edc9ca7948d73c5edf30b238999c4a94a712a4b13291c3"
+    },
+    {
+      "bytes": 437,
+      "path": "apps/web/src/nice2AutoDispatch.ts",
+      "sha256": "46b148fe1ee14f590570e1c91b092299f4c14ce9cb27686e3018dcb1c8886546"
+    },
+    {
+      "bytes": 246,
+      "path": "apps/web/src/nice2JobSelection.ts",
+      "sha256": "f0765ab6bccccde89743bcc4fd2fd9e1149d7b0855f8ae339a9d2dba534b0cb8"
+    },
+    {
+      "bytes": 4947,
+      "path": "apps/web/src/nice2ResultPresentation.ts",
+      "sha256": "881488190ffd8130e37af9c4346c0b2e99e982c7a538000452b76b2cf41f6534"
+    },
+    {
+      "bytes": 388,
+      "path": "apps/web/src/public-main.tsx",
+      "sha256": "e7c73387554f0dc63d530ab3494de5617322c327eb47ceeb33c97137f8d925a7"
+    },
+    {
+      "bytes": 70697,
+      "path": "apps/web/src/styles.css",
+      "sha256": "935acc07a74f290f185a96504c4ca0e983e39152844ae14621d061c2e0238b65"
+    },
+    {
+      "bytes": 8681,
+      "path": "apps/web/src/theme/legacy.css",
+      "sha256": "780a932027e8fcf46cbb0706f7344e43a07fb3f3ad554b6f4cf676111b3644f8"
+    },
+    {
+      "bytes": 40707,
+      "path": "apps/web/src/theme/residence.css",
+      "sha256": "684054f33272adc963e956a65e5a28b32fffdfb85504d377855f6608215458ce"
+    },
+    {
+      "bytes": 1255,
+      "path": "apps/web/src/theme/tokens.css",
+      "sha256": "a8f680a32356d92892870c12706393831f5c3767900032bb714910a6a8974879"
+    },
+    {
+      "bytes": 4648,
+      "path": "apps/web/src/types.ts",
+      "sha256": "739018d88e71b7597b20466e3a3c3f54379bd7b2dc4ffcf2d4fd65bf0a232d4f"
+    },
+    {
+      "bytes": 700,
+      "path": "apps/web/tests/nice2AutoDispatch.test.ts",
+      "sha256": "5ddf3858ccf47bef3022826192c8a0d9a9c857e35cfd843f5e50c6ace6e4c2d6"
+    },
+    {
+      "bytes": 757,
+      "path": "apps/web/tests/nice2JobSelection.test.ts",
+      "sha256": "69fbd10ef8eecd5a73b760f9523cad02ffec67c851463c30b9a27ce5aa9ccf79"
+    },
+    {
+      "bytes": 34205,
+      "path": "apps/web/tests/nice2PublicClientState.test.ts",
+      "sha256": "894214adef01b955392b2d99b174816a13e7e6d7b4c647d16a34aeed9b1c6464"
+    },
+    {
+      "bytes": 1901,
+      "path": "apps/web/tests/nice2PublicDemo.test.ts",
+      "sha256": "acfc9b431a70a6752407a3e4cdebcac8795ccbf26f5e77d05a96497c326e238b"
+    },
+    {
+      "bytes": 3983,
+      "path": "apps/web/tests/nice2ResultPresentation.test.ts",
+      "sha256": "208a15f30a8723126327e4d394a752184008bdb91a145661b49853cef5e8b605"
+    },
+    {
+      "bytes": 2175,
+      "path": "apps/web/tests/residencePresentation.test.ts",
+      "sha256": "fe4c755824263c597aaf6403a09b2e7ab501d54d559fdf2e3cb6783594573c60"
+    },
+    {
+      "bytes": 597,
+      "path": "apps/web/tsconfig.json",
+      "sha256": "76a1316454988eab7c8aa4d52c7c6b452c207bed778f8bc2a20709d463a1eb1c"
+    },
+    {
+      "bytes": 654,
+      "path": "apps/web/vite.config.ts",
+      "sha256": "e178ecb8a9a8714e57cb71aeb4e365d012129d6f99b079d2dfe7601304f0b24a"
+    },
+    {
+      "bytes": 1476,
+      "path": "docs/build-week/BUILD_WEEK_DELTA.md",
+      "sha256": "e828c13fdd0e1892d9c320cef2eb19a0cdfe10d2ea3200f92ffbadd847d6b7e8"
+    },
+    {
+      "bytes": 1215,
+      "path": "docs/build-week/CODEX_AND_GPT56.md",
+      "sha256": "1640e786e5afae127cccb959c628c1d8a24964812004933a14a6c25b0e941dcb"
+    },
+    {
+      "bytes": 846,
+      "path": "docs/build-week/DEPLOYMENT_OPTIONS.md",
+      "sha256": "ce1a4e1a33a2b99d11390604632809aed77df78eac69ff2163b88680d2ab94b5"
+    },
+    {
+      "bytes": 4419,
+      "path": "docs/build-week/FINAL_TECHNICAL_REPORT.md",
+      "sha256": "908ba7db673a9201e07b85a5e63cf5bc62cc57ec49fb638d52b2034ba7eedf64"
+    },
+    {
+      "bytes": 840,
+      "path": "docs/build-week/JUDGE_REPO_MANIFEST.md",
+      "sha256": "e2c4ad59d73b236ad3934df5d30cd6b93be249408ddba7fc925d81ddee920a8f"
+    },
+    {
+      "bytes": 2921,
+      "path": "docs/build-week/JUDGE_TESTING.md",
+      "sha256": "046847d1c07e940268fec66263d1030676c9d7279168d3421b25140d678fea76"
+    },
+    {
+      "bytes": 5134,
+      "path": "docs/build-week/NICE2_DEVPOST_FINAL_CHECKLIST.md",
+      "sha256": "993d599aefa2eb3512f2153aa8e9d3bc83629dd6735df131ef8b280bbad6c142"
+    },
+    {
+      "bytes": 11220,
+      "path": "docs/build-week/NICE2_DEVPOST_FINAL_SUBMISSION_PACKAGE.md",
+      "sha256": "cf79841b5604a36ce51c7d0e1761ebb5ff423ad20684b8fb6de8664a57b3d63f"
+    },
+    {
+      "bytes": 55264,
+      "path": "docs/build-week/NICE2_DEVPOST_THUMBNAIL.png",
+      "sha256": "d2c3c9248ab7bced678308ad6ac92c3b2054a0056c3728f8a2197a37d6293837"
+    },
+    {
+      "bytes": 5699,
+      "path": "docs/build-week/NICE2_FINAL_CORRECTION_PREVIEW_REPORT.md",
+      "sha256": "e429d3d7c837b83172d2971643767f6d5c02f1cca910fe281eb8b69e054eb743"
+    },
+    {
+      "bytes": 7609,
+      "path": "docs/build-week/NICE2_FINAL_VIDEO_RECORDING_PACKAGE.md",
+      "sha256": "deb8e452a6f227be82311ab028ecf6f4dc66bc2093bd6d269bc4f2bc50502a1d"
+    },
+    {
+      "bytes": 968,
+      "path": "docs/build-week/PRIVACY_AND_REPO_EXPORT_REPORT.md",
+      "sha256": "d242563e3b084f516e0606cf6164e266a7e84b0358f710b69dc4459c4582dc45"
+    },
+    {
+      "bytes": 1615,
+      "path": "docs/build-week/PUBLIC_CLIENT_DEPLOYMENT_READINESS.md",
+      "sha256": "0558d3682c88506040732b59ceb1bb7d3a6fde1f9934db2013a97dc8b49c1af1"
+    },
+    {
+      "bytes": 865,
+      "path": "docs/build-week/PUBLIC_DEMO_ENVIRONMENT_MATRIX.md",
+      "sha256": "c6c3cd3ede63ec350a2454693a99b6357e7858ba8a1f66e4db7b11de20550cd3"
+    },
+    {
+      "bytes": 2103,
+      "path": "docs/build-week/TECHNICAL_ARCHITECTURE.md",
+      "sha256": "71fcb041f5828f1339c81debfff9185168fc9299ad5a71728eb0083e918fd80c"
+    },
+    {
+      "bytes": 1340,
+      "path": "docs/build-week/VERCEL_DEPLOYMENT_RUNBOOK.md",
+      "sha256": "f1509bd8e376f05a8b0797350cb50fc480f912e3ae6519ab7410f8343f8cae2c"
+    },
+    {
+      "bytes": 1199469,
+      "path": "docs/build-week/screenshots/01-mirror-desktop.png",
+      "sha256": "ddfb3b82adc99e10e783f99e14a84926660b756e671808d9be722e78884b01ad"
+    },
+    {
+      "bytes": 1359806,
+      "path": "docs/build-week/screenshots/02-scenario-desktop.png",
+      "sha256": "e17378d879cfa80bce5204c7f86544073e0db9a202d6b66394fe31c989168bdd"
+    },
+    {
+      "bytes": 824884,
+      "path": "docs/build-week/screenshots/03-studio-desktop.png",
+      "sha256": "e7ba4ee0b09e01e2c56244efef57f2361994e2746407ccf0dee212314e3b5cbe"
+    },
+    {
+      "bytes": 787726,
+      "path": "docs/build-week/screenshots/04-loop-desktop.png",
+      "sha256": "78ac138da2410e77e9aa50be92c0c16789d2e778ebeb369e5144bf5f8867479b"
+    },
+    {
+      "bytes": 990452,
+      "path": "docs/build-week/screenshots/05-vault-desktop.png",
+      "sha256": "2f5aa7dbf43f2cbfb6e56a91401b630b7bece2e66ce42a866fc0e286f757c882"
+    },
+    {
+      "bytes": 1038649,
+      "path": "docs/build-week/screenshots/06-console-demo-desktop.png",
+      "sha256": "d6faccac1631e7c2e8b5e92933ec10a1cf31c879ee6655ec8eeac6d84464356d"
+    },
+    {
+      "bytes": 599251,
+      "path": "docs/build-week/screenshots/07-scenario-mobile.png",
+      "sha256": "08633dff1cb6a432cfe04b9bca4bf38b75681bda8525fb3ec19197982200a004"
+    },
+    {
+      "bytes": 224103,
+      "path": "docs/build-week/screenshots/08-console-demo-mobile.png",
+      "sha256": "0329c40ef410022aa4a0d0b85fff9efa634f969b2a0bcf5530be968645fc6ad7"
+    },
+    {
+      "bytes": 2501,
+      "path": "docs/design/NICE2_RESIDENCE_CLIENT_UIUX_SYSTEM_v1.0.md",
+      "sha256": "74786ec3b2e6d5e7fe53bb607376426fcfbfb00961233fe3a643c14dc97c9d8e"
+    },
+    {
+      "bytes": 2498,
+      "path": "docs/product/NICE2_PUBLIC_CLIENT_PRODUCT_MODEL_v1.0.md",
+      "sha256": "5de396b2c718c9486c0e1cc0d664bb534b309effd0eb9cfe5abf9b5ed2b10b7b"
+    },
+    {
+      "bytes": 3098,
+      "path": "docs/product/NICE2_PUBLIC_DEMO_STATE_SCHEMA_v1.0.md",
+      "sha256": "63d319b66dcdf95a127bd248e4a01c190465c6979cd83623053f7007df263c8e"
+    },
+    {
+      "bytes": 2370,
+      "path": "docs/reviews/NICE2_CONSOLE_LIBRARY_FORMATTING_QA.md",
+      "sha256": "f5ffd5da8c513bd5e5b89b3f390abe4875683cb29735b9f30e595a0d766b074c"
+    },
+    {
+      "bytes": 2021,
+      "path": "docs/reviews/NICE2_FINAL_CORRECTION_ACCESSIBILITY_REPORT.md",
+      "sha256": "d964f1d59d0130d0a8abf36b6d7929b6bde483205caa55b3262ec59a38a68e86"
+    },
+    {
+      "bytes": 2892,
+      "path": "docs/reviews/NICE2_FINAL_CORRECTION_E2E_REPORT.md",
+      "sha256": "ba4a229b2dcbf10fb808c9bc3f168fd14f2bbe81566355832a3712b1ae0340c7"
+    },
+    {
+      "bytes": 5012,
+      "path": "docs/reviews/NICE2_FINAL_CORRECTION_VISUAL_DIAGNOSIS.md",
+      "sha256": "48cb060879effbf3a4251919b059ad71e97d8db1139f8f5560d1456a222d9017"
+    },
+    {
+      "bytes": 1597,
+      "path": "docs/reviews/NICE2_PUBLIC_CLIENT_E2E_REPORT.md",
+      "sha256": "e602359301c1717565ff8c26ae10fa7f7f587384a371a1cb29cacdc0b302cc8b"
+    },
+    {
+      "bytes": 1510,
+      "path": "docs/reviews/NICE2_PUBLIC_CLIENT_VISUAL_QA_REPORT.md",
+      "sha256": "f82e4fa627f325b50f6ed854e0582cb41b9cc1f77f374cda7dad0137444c7bd2"
+    },
+    {
+      "bytes": 341941,
+      "path": "docs/reviews/nice2-final-correction-screenshots/01-library-before-mobile.png",
+      "sha256": "6f57095f7690a2f98bed63cdc49a0c9d93bb030735b6eb1d5c43481a9a977f78"
+    },
+    {
+      "bytes": 154441,
+      "path": "docs/reviews/nice2-final-correction-screenshots/02-library-after-desktop.png",
+      "sha256": "ae144c39fa1390c14378ffa6f1b5bece38a767f8fbffa328be9233e5961f5b03"
+    },
+    {
+      "bytes": 104797,
+      "path": "docs/reviews/nice2-final-correction-screenshots/03-library-after-mobile.png",
+      "sha256": "d9617909da1b4c6fce0ae5421434f02b29a855f8ff68457fadccde86cd27a3ba"
+    },
+    {
+      "bytes": 189946,
+      "path": "docs/reviews/nice2-final-correction-screenshots/04-scenario-before-mobile.png",
+      "sha256": "4ff930affe4b9c4c5daf6c6b3d67fe584c43f5791fd6f9a71c509dc44b1a0860"
+    },
+    {
+      "bytes": 165693,
+      "path": "docs/reviews/nice2-final-correction-screenshots/05-scenario-after-mobile.png",
+      "sha256": "9ce75e90ce51cd765bce76347e69c484546f19342455e1eae374468c813347e0"
+    },
+    {
+      "bytes": 100702,
+      "path": "docs/reviews/nice2-final-correction-screenshots/06-loop-completion.png",
+      "sha256": "f4db37a99f4e3c00cb1659c3666997d4c2575f4f25e4e9aa695b57275c1e3e79"
+    },
+    {
+      "bytes": 113816,
+      "path": "docs/reviews/nice2-final-correction-screenshots/07-portrait-after-approval.png",
+      "sha256": "ac7c93da2882d3e48703113a7b2ecfb3ae6f73525f2110d5d9a02050671d6577"
+    },
+    {
+      "bytes": 102643,
+      "path": "docs/reviews/nice2-final-correction-screenshots/08-home-mobile.png",
+      "sha256": "554112e66feaa4afabc0b4f5f83a14f6b9e4c52e235846f4f68ca992c7d2fe0b"
+    },
+    {
+      "bytes": 532774,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/01-living-room-desktop.png",
+      "sha256": "bab224d9cd94e0f24a723843cddc1183d5064415201563bed85eb0367fc3f719"
+    },
+    {
+      "bytes": 495836,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/02-self-dossier-desktop.png",
+      "sha256": "b97ebf466f9ec5d7d0c02203a423ac32a4d8b9beade8cd70ff887d79a2127c9c"
+    },
+    {
+      "bytes": 537181,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/03-scenario-builder-desktop.png",
+      "sha256": "72759622b6cf7d0cada1b6a00e7e0439343370234d6944c45cdedde30df068d5"
+    },
+    {
+      "bytes": 431092,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/04-studio-workbench-desktop.png",
+      "sha256": "013689c48eebb7d309a5f09986fac56bcfbc12e04b22fb7c15af4d85f78db836"
+    },
+    {
+      "bytes": 457948,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/05-reality-loop-desktop.png",
+      "sha256": "23e645207baa0cdcac4e68c49b9823002d3241c1fef22f4848b244247f2c8d6f"
+    },
+    {
+      "bytes": 509230,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/06-evidence-browser-desktop.png",
+      "sha256": "a98d2530d6a7186018493feedceeb9d6de595bbc447db1866241ad99b54f6052"
+    },
+    {
+      "bytes": 102438,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/07-console-foyer-desktop.png",
+      "sha256": "25d44497205b4f6f5e572998b3a33ae8488e3c02f1a5b397cb9c623bcbc5a7ff"
+    },
+    {
+      "bytes": 337860,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/08-living-room-mobile.png",
+      "sha256": "8ab7ad2c08275f2117ad8f75b8c87cc4b96fdf5b293dbc79736feccfa3157039"
+    },
+    {
+      "bytes": 321793,
+      "path": "docs/reviews/nice2-public-client-screenshots/after/09-scenario-builder-mobile.png",
+      "sha256": "87fe3553a788d62dec80eacb36d04c897f367360ace814d2267d70b444a52024"
+    },
+    {
+      "bytes": 1199469,
+      "path": "docs/reviews/nice2-public-client-screenshots/before/01-mirror-desktop.png",
+      "sha256": "ddfb3b82adc99e10e783f99e14a84926660b756e671808d9be722e78884b01ad"
+    },
+    {
+      "bytes": 1359806,
+      "path": "docs/reviews/nice2-public-client-screenshots/before/02-scenario-desktop.png",
+      "sha256": "e17378d879cfa80bce5204c7f86544073e0db9a202d6b66394fe31c989168bdd"
+    },
+    {
+      "bytes": 824884,
+      "path": "docs/reviews/nice2-public-client-screenshots/before/03-studio-desktop.png",
+      "sha256": "e7ba4ee0b09e01e2c56244efef57f2361994e2746407ccf0dee212314e3b5cbe"
+    },
+    {
+      "bytes": 787726,
+      "path": "docs/reviews/nice2-public-client-screenshots/before/04-loop-desktop.png",
+      "sha256": "78ac138da2410e77e9aa50be92c0c16789d2e778ebeb369e5144bf5f8867479b"
+    },
+    {
+      "bytes": 990452,
+      "path": "docs/reviews/nice2-public-client-screenshots/before/05-vault-desktop.png",
+      "sha256": "2f5aa7dbf43f2cbfb6e56a91401b630b7bece2e66ce42a866fc0e286f757c882"
+    },
+    {
+      "bytes": 1038649,
+      "path": "docs/reviews/nice2-public-client-screenshots/before/06-console-demo-desktop.png",
+      "sha256": "d6faccac1631e7c2e8b5e92933ec10a1cf31c879ee6655ec8eeac6d84464356d"
+    },
+    {
+      "bytes": 599251,
+      "path": "docs/reviews/nice2-public-client-screenshots/before/07-scenario-mobile.png",
+      "sha256": "08633dff1cb6a432cfe04b9bca4bf38b75681bda8525fb3ec19197982200a004"
+    },
+    {
+      "bytes": 349,
+      "path": "scripts/run-nice2-public-demo.sh",
+      "sha256": "70731892d4f49812b82e014ae26af6103db477dfd0e253559b2dabe25e92c59f"
+    },
+    {
+      "bytes": 215,
+      "path": "scripts/test_nice2_build_week_browser.cjs",
+      "sha256": "af474c0b489bd9917d59ebdb8d222ffb9181e13c86dd55422f772238bd3e5eeb"
+    },
+    {
+      "bytes": 12050,
+      "path": "scripts/test_nice2_public_client_browser.cjs",
+      "sha256": "00b0a5905b3f9b8cf670ceb28dcbb15eb3a8b4e6d7ce773726745403872f874a"
+    },
+    {
+      "bytes": 281,
+      "path": "vercel.json",
+      "sha256": "e323822182d3ad17f310e2387c43094f82681ef16612c6fa2b9b9d46a3952193"
+    }
+  ],
+  "mode": "PUBLIC_STATIC_DEMO",
+  "private_backend_required": false,
+  "schema_version": "nice2-judge-repo-manifest-v1"
+}
