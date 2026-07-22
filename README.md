@@ -11,6 +11,14 @@ This repository is the sanitized public demo prepared for OpenAI Build Week in t
 - **Deployed source commit:** `4973114f7c579502f99fd833a8d4a5ee0e73239a`
 - **Accounts or credentials:** none required
 
+## Build Week provenance
+
+Nice2 and its Alina Console governance control plane were both conceived on July 15, 2026, after the OpenAI Build Week submission period had opened. All ideation, naming, interviews, product architecture, identity-governance design, interface design, implementation, testing, privacy review, public-repository preparation, deployment, and submission work for both Nice2 and Alina Console happened during OpenAI Build Week. There was no pre-existing Nice2 product, Alina Console product, or Nice2/Alina Console codebase before July 15.
+
+Nice2 itself—including the Identity Root and Life Threads model, Residence client, integrated decision flow, bounded delegation, Reality Feedback Loop, evidence governance, Alina Console review and audit workflows, public repository, and deployed demo—was created during the hackathon.
+
+The public repository uses a sanitized single-commit history to avoid exposing private material, so the public commit does not represent the full development chronology. Build-period provenance is supported by the verified Codex /feedback session, dated internal commits, and Vercel Preview/Production deployment history.
+
 ## The problem
 
 Most productivity tools split a person into separate projects and optimize each one independently. Real decisions do not behave that way. A career move can affect health, family, identity, finances, and creative work at the same time. The hard part is not generating more options; it is deciding what should win, what must not be sacrificed, and what can safely continue without you.
@@ -101,7 +109,7 @@ Direct routes:
 
 Codex acted as the repository-level engineering environment for the final sprint. It was used to:
 
-- inspect the existing product and governance architecture;
+- inspect and refactor earlier Nice2 and Alina Console iterations created during the same Build Week;
 - implement and refactor the React/TypeScript public client;
 - connect shared browser-local workflows across rooms;
 - add state migration, corruption recovery, reset, deep links, and deterministic fixtures;
